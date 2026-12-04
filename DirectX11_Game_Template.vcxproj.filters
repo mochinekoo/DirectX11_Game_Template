@@ -197,9 +197,6 @@
     <ClCompile Include="MochinekoEngine\ImageManager.cpp">
       <Filter>MochinekoEngine\Manager</Filter>
     </ClCompile>
-    <ClCompile Include="MochinekoEngine\Main.cpp">
-      <Filter>MochinekoEngine</Filter>
-    </ClCompile>
     <ClCompile Include="MochinekoEngine\ObjectManager.cpp">
       <Filter>MochinekoEngine\Manager</Filter>
     </ClCompile>
@@ -292,6 +289,9 @@
     </ClCompile>
     <ClCompile Include="MochinekoEngine\FFmpegEncoder.cpp">
       <Filter>MochinekoEngine\Util</Filter>
+    </ClCompile>
+    <ClCompile Include="Main.cpp">
+      <Filter>Source</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>

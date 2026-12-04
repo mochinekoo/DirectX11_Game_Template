@@ -15,6 +15,15 @@ namespace MochinekoEngine {
 	const bool DEBUG_MODE = false;
 #endif
 
+	bool InitEngine(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR lpCmdLine, int nCmdShow);
+	void SetMainLoopFunc(std::function<void()> func);
+
+	void InitWindow(HINSTANCE hInstance, HINSTANCE hPrevInstance, LPSTR lpCmdLine, int nCmdShow);
+
+	LRESULT CALLBACK WndProc(HWND hwnd, UINT message, WPARAM wParam, LPARAM lParam);
+	void InitImGUI();
+	void DrawDebugImGUI();
+
 	HWND GetGameWindowHandle();
 	bool CanShutdown();
 	void Shutdown();

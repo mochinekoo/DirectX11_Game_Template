@@ -66,6 +66,7 @@
     <ClInclude Include="MochinekoEngine\VideoObject.h" />
   </ItemGroup>
   <ItemGroup>
+    <ClCompile Include="Main.cpp" />
     <ClCompile Include="MochinekoEngine\Cube.cpp" />
     <ClCompile Include="MochinekoEngine\FFmpegEncoder.cpp" />
     <ClCompile Include="MochinekoEngine\Square.cpp" />
@@ -94,7 +95,6 @@
     <ClCompile Include="MochinekoEngine\ImGUI\imgui_widgets.cpp" />
     <ClCompile Include="MochinekoEngine\InputManager.cpp" />
     <ClCompile Include="MochinekoEngine\LightManager.cpp" />
-    <ClCompile Include="MochinekoEngine\Main.cpp" />
     <ClCompile Include="MochinekoEngine\ModelManager.cpp" />
     <ClCompile Include="MochinekoEngine\ObjectManager.cpp" />
     <ClCompile Include="MochinekoEngine\SceneManager.cpp" />
